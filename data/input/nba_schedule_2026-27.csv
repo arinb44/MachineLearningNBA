@@ -346,7 +346,7 @@ game_id,date,tip_et,time_et,season_type,home_team,away_team,venue,city,broadcast
 401909334,2026-11-27,2026-11-27 21:30,9:30 PM,regular,UTA,DEN,Delta Center,"Salt Lake City, UT",KJZZ-TV / Jazz+,False
 401909335,2026-11-27,2026-11-27 21:30,9:30 PM,regular,LAC,NOP,Intuit Dome,"Inglewood, CA",ClipperVision / GCSEN / Pelicans.com,False
 401909336,2026-11-27,2026-11-27 21:30,9:30 PM,regular,POR,GSW,Moda Center,"Portland, OR",KUNP 16 / BlazerVision,False
-401910046,2026-11-28,2026-11-28 17:00,5:00 PM,regular,WAS,ORL,Capital One Arena,"Washington, DC",MNMT,False
+401910046,2026-11-28,2026-11-28 17:00,5:00 PM,regular,WAS,ORL,Capital One Arena,"Washington, DC",MNMT2 / MNMT,False
 401910047,2026-11-28,2026-11-28 18:00,6:00 PM,regular,CHA,BKN,Spectrum Center,"Charlotte, NC",DAZN (YES),False
 401910048,2026-11-28,2026-11-28 20:00,8:00 PM,regular,CHI,IND,United Center,"Chicago, IL",DAZN IND,False
 401910049,2026-11-28,2026-11-28 20:00,8:00 PM,regular,MIL,OKC,Fiserv Forum,"Milwaukee, WI",MyMi / Bucks App / Thunder App,False
@@ -383,13 +383,39 @@ game_id,date,tip_et,time_et,season_type,home_team,away_team,venue,city,broadcast
 401910080,2026-12-02,2026-12-02 20:00,8:00 PM,regular,MIL,NYK,Fiserv Forum,"Milwaukee, WI",MyMi / Bucks App,False
 401910081,2026-12-02,2026-12-02 20:00,8:00 PM,regular,NOP,LAL,Smoothie King Center,"New Orleans, LA",Spectrum Sports Net / Spectrum Sports Net + / GCSEN / Pelicans.com,False
 401910082,2026-12-02,2026-12-02 20:00,8:00 PM,regular,OKC,BKN,Paycom Center,"Oklahoma City, OK",KSBI / Thunder App / DAZN (YES),False
+401910085,2026-12-02,2026-12-02 20:00,8:00 PM,regular,ATL,IND,State Farm Arena,"Atlanta, GA",,False
+401910088,2026-12-02,2026-12-02 20:00,8:00 PM,regular,SAS,TOR,Frost Bank Center,"San Antonio, TX",,False
 401910083,2026-12-02,2026-12-02 21:00,9:00 PM,regular,PHX,SAC,Mortgage Matchup Center,"Phoenix, AZ",Arizona's Family 3TV / Suns Live,False
 401910084,2026-12-02,2026-12-02 22:30,10:30 PM,regular,LAC,MIN,Intuit Dome,"Inglewood, CA",NBA TV / ClipperVision / DAZN MIN,False
-401910085,2026-12-03,2026-12-03 19:00,7:00 PM,regular,ATL,IND,State Farm Arena,"Atlanta, GA",,False
 401910086,2026-12-03,2026-12-03 19:30,7:30 PM,regular,MIA,WAS,Kaseya Center,"Miami, FL",MNMT,False
 401910087,2026-12-03,2026-12-03 20:00,8:00 PM,regular,CHI,CLE,United Center,"Chicago, IL",NBA TV / DAZN CLE,False
-401910088,2026-12-03,2026-12-03 20:00,8:00 PM,regular,SAS,TOR,Frost Bank Center,"San Antonio, TX",,False
 401910089,2026-12-03,2026-12-03 22:00,10:00 PM,regular,POR,UTA,Moda Center,"Portland, OR",KUNP 16 / BlazerVision / KJZZ-TV / Jazz+,False
+401909450,2026-12-04,2026-12-04 19:00,7:00 PM,regular,ATL,PHI,State Farm Arena,"Atlanta, GA",Prime Video,False
+401909451,2026-12-04,2026-12-04 21:30,9:30 PM,regular,DAL,SAS,American Airlines Center,"Dallas, TX",Prime Video / DAZN SAS,False
+401909452,2026-12-05,2026-12-05 19:30,7:30 PM,regular,DET,BOS,Little Caesars Arena,"Detroit, MI",Prime Video,False
+401909453,2026-12-05,2026-12-05 22:00,10:00 PM,regular,POR,MEM,Moda Center,"Portland, OR",Prime Video,False
+401937096,2026-12-06,2026-12-06 15:30,3:30 PM,regular,HOU,PHX,Toyota Center (Houston),"Houston, TX",Arizona's Family 3TV / Suns Live,False
+401937097,2026-12-06,2026-12-06 17:00,5:00 PM,regular,UTA,MIL,Delta Center,"Salt Lake City, UT",KJZZ-TV / Jazz+,False
+401937098,2026-12-06,2026-12-06 18:00,6:00 PM,regular,CLE,ORL,Rocket Arena,"Cleveland, OH",DAZN CLE,False
+401937099,2026-12-06,2026-12-06 18:00,6:00 PM,regular,NYK,WAS,Madison Square Garden,"New York, NY",MNMT,False
+401937100,2026-12-06,2026-12-06 19:00,7:00 PM,regular,MIN,LAC,Target Center,"Minneapolis, MN",DAZN MIN,False
+401937101,2026-12-06,2026-12-06 19:00,7:00 PM,regular,OKC,LAL,Paycom Center,"Oklahoma City, OK",KSBI / Thunder App / Spectrum Sports Net / Spectrum Sports Net +,False
+401937102,2026-12-06,2026-12-06 21:00,9:00 PM,regular,DEN,SAC,Ball Arena,"Denver, CO",,False
+401937103,2026-12-07,2026-12-07 19:00,7:00 PM,regular,IND,MIA,Gainbridge Fieldhouse,"Indianapolis, IN",Peacock / NBCSN / DAZN IND,False
+401937104,2026-12-07,2026-12-07 19:30,7:30 PM,regular,TOR,CHA,Scotiabank Arena,"Toronto, ON",,False
+401937105,2026-12-07,2026-12-07 20:00,8:00 PM,regular,CHI,BKN,United Center,"Chicago, IL",DAZN (YES),False
+401937106,2026-12-07,2026-12-07 20:00,8:00 PM,regular,NOP,GSW,Smoothie King Center,"New Orleans, LA",,False
+401937107,2026-12-10,2026-12-10 19:00,7:00 PM,regular,CHA,NYK,Spectrum Center,"Charlotte, NC",,False
+401937108,2026-12-10,2026-12-10 19:00,7:00 PM,regular,ORL,CHI,Kia Center,"Orlando, FL",,False
+401937109,2026-12-10,2026-12-10 19:00,7:00 PM,regular,WAS,IND,Capital One Arena,"Washington, DC",MNMT / DAZN IND,False
+401937110,2026-12-10,2026-12-10 19:30,7:30 PM,regular,BKN,NOP,Barclays Center,"Brooklyn, NY",DAZN (YES),False
+401937111,2026-12-10,2026-12-10 19:30,7:30 PM,regular,MIA,CLE,Kaseya Center,"Miami, FL",DAZN CLE,False
+401937112,2026-12-10,2026-12-10 20:00,8:00 PM,regular,MIL,TOR,Fiserv Forum,"Milwaukee, WI",,False
+401937113,2026-12-10,2026-12-10 21:00,9:00 PM,regular,PHX,OKC,Mortgage Matchup Center,"Phoenix, AZ",Arizona's Family 3TV / Suns Live / KSBI / Thunder App,False
+401937114,2026-12-10,2026-12-10 22:00,10:00 PM,regular,GSW,DEN,Chase Center,"San Francisco, CA",,False
+401937115,2026-12-10,2026-12-10 22:00,10:00 PM,regular,LAL,UTA,crypto.com Arena,"Los Angeles, CA",Spectrum Sports Net / Spectrum Sports Net + / KJZZ-TV / Jazz+,False
+401937116,2026-12-10,2026-12-10 22:00,10:00 PM,regular,SAC,MIN,Golden 1 Center,"Sacramento, CA",DAZN MIN,False
+401937117,2026-12-10,2026-12-10 22:30,10:30 PM,regular,LAC,HOU,Intuit Dome,"Inglewood, CA",,False
 401910090,2026-12-12,2026-12-12 17:00,5:00 PM,regular,MEM,MIL,FedExForum,"Memphis, TN",NBA TV / MyMi / Bucks App,False
 401910091,2026-12-12,2026-12-12 19:00,7:00 PM,regular,WAS,CHA,Capital One Arena,"Washington, DC",MNMT,False
 401910092,2026-12-12,2026-12-12 19:30,7:30 PM,regular,PHI,ORL,Xfinity Mobile Arena,"Philadelphia, PA",,False
