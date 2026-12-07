@@ -2,115 +2,92 @@ team,player,status,detail
 ATL,Asa Newell,Out,Toe
 ATL,CJ McCollum,Out,Calf
 ATL,Henri Veesaar,Out,Knee
-ATL,Jock Landale,Out,Toe
+ATL,Luguentz Dort,Out,Shoulder
 ATL,Mouhamed Gueye,Out,Foot
 BKN,Moritz Wagner,Out,Knee
 BKN,Nolan Traore,Out,Hamstring
-BOS,Mitchell Robinson,Out,Illness
-BOS,Paul George,Out,Rest
-CHA,Dennis Schroder,Out,Hamstring
 CHA,Kon Knueppel,Out,Hamstring
 CHI,Caleb Wilson,Out,Hand
-CHI,Josh Giddey,Day-To-Day,Ankle
-CHI,Leonard Miller,Day-To-Day,Hamstring
+CHI,Josh Giddey,Out,Hamstring
 CHI,Norman Powell,Out,Hamstring
 CLE,Evan Mobley,Out,Toe
+CLE,Meleek Thomas,Day-To-Day,Illness
 CLE,Nae'Qwan Tomlin,Out,Back
-DAL,Caleb Martin,Day-To-Day,Ankle
-DAL,Daniel Gafford,Day-To-Day,Shoulder
+CLE,Norchad Omier,Out,Foot
+DAL,Caleb Martin,Out,Ankle
 DAL,Dereck Lively II,Out,Foot
+DAL,Marcus Sasser,Day-To-Day,Leg
 DAL,Sergio de Larrea,Out,Knee
 DAL,Tarik Biberovic,Out,Heel
-DAL,Tobi Lawal,Out,Groin
-DEN,Aaron Gordon,Out,Rest
-DEN,Christian Braun,Out,Illness
-DEN,DeMar DeRozan,Out,Back
-DEN,Jamal Murray,Out,Rest
+DEN,Jamal Murray,Day-To-Day,Ankle
 DEN,Spencer Jones,Out,Thumb
 DET,Cade Cunningham,Out,Knee
-DET,Duncan Robinson,Out,Quadriceps
-DET,Ebuka Okorie,Out,Oblique
-DET,Jalen Duren,Out,Hamstring
-DET,Kevin Huerter,Day-To-Day,Calf
-DET,Paul Reed,Day-To-Day,Wrist
+DET,Jalen Duren,Out,Ankle
+DET,Javonte Green,Day-To-Day,Groin
+DET,Paul Reed,Day-To-Day,Ankle
 DET,Taurean Prince,Out,Knee
-GSW,Brandin Podziemski,Day-To-Day,Knee
-GSW,De'Anthony Melton,Day-To-Day,Ankle
-GSW,Gui Santos,Day-To-Day,Knee
+GSW,Gary Payton II,Out,Knee
 GSW,Jimmy Butler III,Out,Knee
 GSW,Kristaps Porzingis,Out,Illness
 GSW,Moses Moody,Out,Knee
 GSW,Stephen Curry,Out,Abdomen
-HOU,Isaiah Crawford,Out,Knee
 IND,Ben Sheppard,Out,Knee
 IND,Johnny Furphy,Out,Knee
-IND,T.J. McConnell,Day-To-Day,Hamstring
-IND,Tyrese Haliburton,Out,Hamstring
+IND,Quenton Jackson,Out,Foot
 LAC,Bradley Beal,Out,Knee
 LAC,Jordan Miller,Out,Shoulder
-LAC,Yanic Konan Niederhauser,Day-To-Day,Toe
+LAC,Yanic Konan Niederhauser,Out,Toe
 MEM,Cameron Boozer,Out,Ankle
+MEM,Cedric Coward,Day-To-Day,Calf
 MEM,GG Jackson,Out,Foot
-MEM,Isaiah Stewart,Day-To-Day,Hip
 MEM,Jerami Grant,Out,Calf
 MEM,Richie Saunders,Out,Knee
 MEM,Scotty Pippen Jr.,Out,Back
-MEM,Zach Edey,Out,Ankle
-MIA,Giannis Antetokounmpo,Day-To-Day,Lower Leg
-MIA,Pelle Larsson,Day-To-Day,Hip
-MIL,Jaime Jaquez Jr.,Day-To-Day,Ankle
-MIL,Kasparas Jakucionis,Out,Ankle
+MEM,Ty Jerome,Day-To-Day,Hamstring
+MIA,Giannis Antetokounmpo,Out,Toe
 MIL,Myles Turner,Out,Knee
 MIN,Anthony Edwards,Out,Knee
 MIN,Donte DiVincenzo,Out,Achilles
+MIN,Jaden McDaniels,Day-To-Day,Illness
 MIN,Jaylen Clark,Out,Hamstring
 MIN,LaMelo Ball,Out,Ankle
 NOP,Bennedict Mathurin,Out,Foot
-NOP,Dejounte Murray,Out,Ankle
-NOP,Herbert Jones,Out,Knee
 NOP,Julian Reese,Day-To-Day,Knee
-NOP,Trey Murphy III,Out,Knee
-NOP,Yves Missi,Out,Knee
-NYK,Andre Drummond,Out,Concussion
-NYK,Josh Hart,Day-To-Day,Calf
-OKC,Aday Mara,Out,Lower Leg
+NOP,Karlo Matkovic,Out,Achilles
+NYK,Dalton Knecht,Day-To-Day,Knee
+NYK,Jordan Clarkson,Out,Foot
+NYK,OG Anunoby,Day-To-Day,Hamstring
 OKC,Cason Wallace,Out,Shoulder
 OKC,Chet Holmgren,Out,Knee
 OKC,Jalen Williams,Out,Leg
 OKC,Jaylin Williams,Out,Back
-OKC,Nikola Topic,Out,Hip
 OKC,Thomas Sorber,Out,Knee
 ORL,Izaiyah Nelson,Out,Ankle
 ORL,Jonathan Isaac,Out,Knee
-ORL,Kevin Porter Jr.,Day-To-Day,Not Injury Related
 ORL,Noah Penda,Out,Hamstring
 ORL,Paolo Banchero,Out,Ankle
 PHI,Ariel Hukporti,Out,Achilles
-PHI,Dean Wade,Out,Hamstring
-PHI,Dominick Barlow,Day-To-Day,Back
+PHI,Dean Wade,Out,Illness
 PHI,Jaylen Brown,Out,Hamstring
+PHX,Dejounte Murray,Out,Not Injury Related
 PHX,Mark Williams,Out,Shoulder
-POR,Chris Youngblood,Out,Heel
-POR,Damian Lillard,Day-To-Day,Calf
-POR,Deni Avdija,Day-To-Day,Leg
-POR,Robert Williams III,Day-To-Day,Illness
+POR,Damian Lillard,Out,Calf
+POR,Jrue Holiday,Day-To-Day,Shoulder
 POR,Shaedon Sharpe,Out,Knee
 POR,Vit Krejci,Out,Ankle
-POR,Yang Hansen,Day-To-Day,Ankle
+POR,Yang Hansen,Out,Ankle
 SAC,Ben Simmons,Out,Achilles
-SAC,Maxime Raynaud,Out,Knee
 SAC,Zach LaVine,Out,Knee
-SAS,Dylan Harper,Out,Hip
 SAS,Jayden Quaintance,Out,Knee
-SAS,Keldon Johnson,Day-To-Day,Knee
 SAS,Tobias Harris,Out,Calf
-SAS,Victor Wembanyama,Out,Back
-TOR,Allen Graves,Day-To-Day,Hip
 TOR,Kawhi Leonard,Out,Knee
 TOR,RJ Barrett,Out,Hamstring
+TOR,Trayce Jackson-Davis,Out,Ankle
 UTA,Jaren Jackson Jr.,Out,Knee
+UTA,Josh Green,Out,Ankle
 UTA,Lauri Markkanen,Out,Hand
-UTA,Svi Mykhailiuk,Day-To-Day,Calf
+UTA,Svi Mykhailiuk,Out,Calf
+WAS,Deandre Ayton,Day-To-Day,Illness
 WAS,Felix Okpara,Suspension,Suspension
 WAS,Jamir Watkins,Out,Knee
 WAS,Justin Champagnie,Out,Foot

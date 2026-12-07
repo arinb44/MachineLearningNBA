@@ -141,7 +141,7 @@ game_id,date,tip_et,time_et,season_type,home_team,away_team,venue,city,broadcast
 401909279,2026-10-30,2026-10-30 19:30,7:30 PM,regular,BKN,DET,Barclays Center,"Brooklyn, NY",NBA League Pass / DAZN (YES),False
 401909280,2026-10-30,2026-10-30 19:30,7:30 PM,regular,PHI,NYK,Xfinity Mobile Arena,"Philadelphia, PA",Prime Video,False
 401909281,2026-10-30,2026-10-30 19:30,7:30 PM,regular,TOR,ORL,Scotiabank Arena,"Toronto, ON",NBA League Pass,False
-401909282,2026-10-30,2026-10-30 20:00,8:00 PM,regular,MIA,IND,Kaseya Center,"Miami, FL",NBA League Pass / DAZN IND,False
+401909282,2026-10-30,2026-10-30 20:00,8:00 PM,regular,MIA,IND,Kaseya Center,"Miami, FL",NBA League Pass,False
 401909283,2026-10-30,2026-10-30 20:00,8:00 PM,regular,DAL,HOU,American Airlines Center,"Dallas, TX",NBA League Pass / KFAA-TV / MavsTV,False
 401909284,2026-10-30,2026-10-30 20:00,8:00 PM,regular,MIN,LAC,Target Center,"Minneapolis, MN",NBA League Pass / ClipperVision,False
 401909285,2026-10-30,2026-10-30 22:00,10:00 PM,regular,GSW,LAL,Chase Center,"San Francisco, CA",Prime Video,False
@@ -337,7 +337,7 @@ game_id,date,tip_et,time_et,season_type,home_team,away_team,venue,city,broadcast
 401909325,2026-11-25,2026-11-25 22:00,10:00 PM,regular,POR,SAS,Moda Center,"Portland, OR",ESPN / KUNP 16 / BlazerVision,False
 401909326,2026-11-27,2026-11-27 19:00,7:00 PM,regular,NYK,MIA,Madison Square Garden,"New York, NY",Prime Video,False
 401909327,2026-11-27,2026-11-27 19:30,7:30 PM,regular,DET,MIL,Little Caesars Arena,"Detroit, MI",MyMi / Bucks App,False
-401909328,2026-11-27,2026-11-27 19:30,7:30 PM,regular,IND,PHI,Gainbridge Fieldhouse,"Indianapolis, IN",,False
+401909328,2026-11-27,2026-11-27 19:30,7:30 PM,regular,IND,PHI,Gainbridge Fieldhouse,"Indianapolis, IN",DAZN IND,False
 401909329,2026-11-27,2026-11-27 19:30,7:30 PM,regular,TOR,BKN,Scotiabank Arena,"Toronto, ON",DAZN (YES),False
 401909330,2026-11-27,2026-11-27 20:00,8:00 PM,regular,BOS,ATL,TD Garden,"Boston, MA",,False
 401909331,2026-11-27,2026-11-27 20:30,8:30 PM,regular,MIN,MEM,Target Center,"Minneapolis, MN",DAZN MIN / DAZN MEM,False
@@ -395,27 +395,31 @@ game_id,date,tip_et,time_et,season_type,home_team,away_team,venue,city,broadcast
 401909452,2026-12-05,2026-12-05 19:30,7:30 PM,regular,DET,BOS,Little Caesars Arena,"Detroit, MI",Prime Video,False
 401909453,2026-12-05,2026-12-05 22:00,10:00 PM,regular,POR,MEM,Moda Center,"Portland, OR",Prime Video,False
 401937096,2026-12-06,2026-12-06 15:30,3:30 PM,regular,HOU,PHX,Toyota Center (Houston),"Houston, TX",Arizona's Family 3TV / Suns Live,False
-401937097,2026-12-06,2026-12-06 17:00,5:00 PM,regular,UTA,MIL,Delta Center,"Salt Lake City, UT",KJZZ-TV / Jazz+,False
+401937097,2026-12-06,2026-12-06 17:00,5:00 PM,regular,UTA,MIL,Delta Center,"Salt Lake City, UT",KJZZ-TV / Jazz+ / MyMi / Bucks App,False
 401937098,2026-12-06,2026-12-06 18:00,6:00 PM,regular,CLE,ORL,Rocket Arena,"Cleveland, OH",DAZN CLE,False
 401937099,2026-12-06,2026-12-06 18:00,6:00 PM,regular,NYK,WAS,Madison Square Garden,"New York, NY",MNMT,False
-401937100,2026-12-06,2026-12-06 19:00,7:00 PM,regular,MIN,LAC,Target Center,"Minneapolis, MN",DAZN MIN,False
+401937100,2026-12-06,2026-12-06 19:00,7:00 PM,regular,MIN,LAC,Target Center,"Minneapolis, MN",DAZN MIN / ClipperVision,False
 401937101,2026-12-06,2026-12-06 19:00,7:00 PM,regular,OKC,LAL,Paycom Center,"Oklahoma City, OK",KSBI / Thunder App / Spectrum Sports Net / Spectrum Sports Net +,False
 401937102,2026-12-06,2026-12-06 21:00,9:00 PM,regular,DEN,SAC,Ball Arena,"Denver, CO",,False
-401937103,2026-12-07,2026-12-07 19:00,7:00 PM,regular,IND,MIA,Gainbridge Fieldhouse,"Indianapolis, IN",Peacock / NBCSN / DAZN IND,False
-401937104,2026-12-07,2026-12-07 19:30,7:30 PM,regular,TOR,CHA,Scotiabank Arena,"Toronto, ON",,False
+401937103,2026-12-07,2026-12-07 19:00,7:00 PM,regular,IND,MIA,Gainbridge Fieldhouse,"Indianapolis, IN",NBCSN / Peacock / DAZN IND,False
+401937104,2026-12-07,2026-12-07 19:30,7:30 PM,regular,TOR,CHA,Scotiabank Arena,"Toronto, ON",NBA League Pass,False
 401937105,2026-12-07,2026-12-07 20:00,8:00 PM,regular,CHI,BKN,United Center,"Chicago, IL",DAZN (YES),False
-401937106,2026-12-07,2026-12-07 20:00,8:00 PM,regular,NOP,GSW,Smoothie King Center,"New Orleans, LA",,False
+401937106,2026-12-07,2026-12-07 20:00,8:00 PM,regular,NOP,GSW,Smoothie King Center,"New Orleans, LA",GCSEN / Pelicans.com,False
+401937079,2026-12-08,2026-12-08 19:00,7:00 PM,regular,ATL,BOS,State Farm Arena,"Atlanta, GA",Prime Video,False
+401937080,2026-12-08,2026-12-08 21:30,9:30 PM,regular,MEM,SAS,FedExForum,"Memphis, TN",Prime Video,False
 401937107,2026-12-10,2026-12-10 19:00,7:00 PM,regular,CHA,NYK,Spectrum Center,"Charlotte, NC",,False
 401937108,2026-12-10,2026-12-10 19:00,7:00 PM,regular,ORL,CHI,Kia Center,"Orlando, FL",,False
 401937109,2026-12-10,2026-12-10 19:00,7:00 PM,regular,WAS,IND,Capital One Arena,"Washington, DC",MNMT / DAZN IND,False
-401937110,2026-12-10,2026-12-10 19:30,7:30 PM,regular,BKN,NOP,Barclays Center,"Brooklyn, NY",DAZN (YES),False
+401938680,2026-12-10,2026-12-10 19:00,7:00 PM,regular,PHI,DET,Xfinity Mobile Arena,"Philadelphia, PA",,False
+401937110,2026-12-10,2026-12-10 19:30,7:30 PM,regular,BKN,NOP,Barclays Center,"Brooklyn, NY",DAZN (YES) / GCSEN / Pelicans.com,False
 401937111,2026-12-10,2026-12-10 19:30,7:30 PM,regular,MIA,CLE,Kaseya Center,"Miami, FL",DAZN CLE,False
-401937112,2026-12-10,2026-12-10 20:00,8:00 PM,regular,MIL,TOR,Fiserv Forum,"Milwaukee, WI",,False
+401937112,2026-12-10,2026-12-10 20:00,8:00 PM,regular,MIL,TOR,Fiserv Forum,"Milwaukee, WI",MyMi / Bucks App,False
+401938765,2026-12-10,2026-12-10 20:00,8:00 PM,regular,DAL,POR,American Airlines Center,"Dallas, TX",KFAA-TV / MavsTV / KUNP 16 / BlazerVision,False
 401937113,2026-12-10,2026-12-10 21:00,9:00 PM,regular,PHX,OKC,Mortgage Matchup Center,"Phoenix, AZ",Arizona's Family 3TV / Suns Live / KSBI / Thunder App,False
 401937114,2026-12-10,2026-12-10 22:00,10:00 PM,regular,GSW,DEN,Chase Center,"San Francisco, CA",,False
 401937115,2026-12-10,2026-12-10 22:00,10:00 PM,regular,LAL,UTA,crypto.com Arena,"Los Angeles, CA",Spectrum Sports Net / Spectrum Sports Net + / KJZZ-TV / Jazz+,False
 401937116,2026-12-10,2026-12-10 22:00,10:00 PM,regular,SAC,MIN,Golden 1 Center,"Sacramento, CA",DAZN MIN,False
-401937117,2026-12-10,2026-12-10 22:30,10:30 PM,regular,LAC,HOU,Intuit Dome,"Inglewood, CA",,False
+401937117,2026-12-10,2026-12-10 22:30,10:30 PM,regular,LAC,HOU,Intuit Dome,"Inglewood, CA",ClipperVision,False
 401910090,2026-12-12,2026-12-12 17:00,5:00 PM,regular,MEM,MIL,FedExForum,"Memphis, TN",NBA TV / MyMi / Bucks App,False
 401910091,2026-12-12,2026-12-12 19:00,7:00 PM,regular,WAS,CHA,Capital One Arena,"Washington, DC",MNMT,False
 401910092,2026-12-12,2026-12-12 19:30,7:30 PM,regular,PHI,ORL,Xfinity Mobile Arena,"Philadelphia, PA",,False
@@ -560,7 +564,7 @@ game_id,date,tip_et,time_et,season_type,home_team,away_team,venue,city,broadcast
 401910226,2026-12-31,2026-12-31 13:00,1:00 PM,regular,CHA,SAS,Spectrum Center,"Charlotte, NC",NBA TV / DAZN SAS,False
 401910227,2026-12-31,2026-12-31 15:00,3:00 PM,regular,ATL,MIL,State Farm Arena,"Atlanta, GA",MyMi / Bucks App,False
 401910228,2026-12-31,2026-12-31 15:00,3:00 PM,regular,CLE,LAC,Rocket Arena,"Cleveland, OH",DAZN CLE / ClipperVision,False
-401910229,2026-12-31,2026-12-31 15:00,3:00 PM,regular,IND,ORL,Gainbridge Fieldhouse,"Indianapolis, IN",DAZN IND,False
+401910229,2026-12-31,2026-12-31 15:00,3:00 PM,regular,IND,ORL,Gainbridge Fieldhouse,"Indianapolis, IN",,False
 401910230,2026-12-31,2026-12-31 16:00,4:00 PM,regular,MIN,DEN,Target Center,"Minneapolis, MN",Prime Video,False
 401910231,2026-12-31,2026-12-31 18:00,6:00 PM,regular,SAC,BKN,Golden 1 Center,"Sacramento, CA",DAZN (YES),False
 401910232,2026-12-31,2026-12-31 20:00,8:00 PM,regular,NOP,LAL,Smoothie King Center,"New Orleans, LA",Spectrum Sports Net / Spectrum Sports Net + / GCSEN / Pelicans.com,False
@@ -610,7 +614,7 @@ game_id,date,tip_et,time_et,season_type,home_team,away_team,venue,city,broadcast
 401910276,2027-01-06,2027-01-06 20:00,8:00 PM,regular,NOP,POR,Smoothie King Center,"New Orleans, LA",BlazerVision / GCSEN / Pelicans.com,False
 401910277,2027-01-06,2027-01-06 20:00,8:00 PM,regular,SAS,IND,Frost Bank Center,"San Antonio, TX",DAZN IND,False
 401910278,2027-01-06,2027-01-06 22:00,10:00 PM,regular,GSW,NYK,Chase Center,"San Francisco, CA",ESPN,False
-401910279,2027-01-07,2027-01-07 19:00,7:00 PM,regular,ATL,IND,State Farm Arena,"Atlanta, GA",DAZN IND,False
+401910279,2027-01-07,2027-01-07 19:00,7:00 PM,regular,ATL,IND,State Farm Arena,"Atlanta, GA",,False
 401910280,2027-01-07,2027-01-07 19:00,7:00 PM,regular,CHA,DEN,Spectrum Center,"Charlotte, NC",DAZN CHA,False
 401910281,2027-01-07,2027-01-07 19:00,7:00 PM,regular,ORL,CLE,Kia Center,"Orlando, FL",DAZN CLE,False
 401910282,2027-01-07,2027-01-07 19:00,7:00 PM,regular,WAS,OKC,Capital One Arena,"Washington, DC",KSBI / Thunder App / MNMT,False
@@ -757,7 +761,7 @@ game_id,date,tip_et,time_et,season_type,home_team,away_team,venue,city,broadcast
 401910419,2027-01-25,2027-01-25 20:00,8:00 PM,regular,NOP,CLE,Smoothie King Center,"New Orleans, LA",GCSEN / Pelicans.com / DAZN CLE,False
 401910420,2027-01-25,2027-01-25 21:30,9:30 PM,regular,DEN,SAC,Ball Arena,"Denver, CO",NBCSN,False
 401910421,2027-01-26,2027-01-26 19:00,7:00 PM,regular,DET,ATL,Little Caesars Arena,"Detroit, MI",,False
-401910422,2027-01-26,2027-01-26 19:00,7:00 PM,regular,IND,CHI,Gainbridge Fieldhouse,"Indianapolis, IN",,False
+401910422,2027-01-26,2027-01-26 19:00,7:00 PM,regular,IND,CHI,Gainbridge Fieldhouse,"Indianapolis, IN",DAZN IND,False
 401910423,2027-01-26,2027-01-26 19:30,7:30 PM,regular,NYK,PHX,Madison Square Garden,"New York, NY",Suns Live / Arizona's Family 3TV,False
 401910424,2027-01-26,2027-01-26 20:00,8:00 PM,regular,SAS,HOU,Frost Bank Center,"San Antonio, TX",NBC,False
 401910425,2027-01-26,2027-01-26 21:00,9:00 PM,regular,UTA,MIL,Delta Center,"Salt Lake City, UT",KJZZ-TV / Jazz+ / MyMi / Bucks App,False
@@ -772,7 +776,7 @@ game_id,date,tip_et,time_et,season_type,home_team,away_team,venue,city,broadcast
 401910434,2027-01-27,2027-01-27 20:30,8:30 PM,regular,HOU,NOP,Toyota Center (Houston),"Houston, TX",GCSEN / Pelicans.com,False
 401910435,2027-01-27,2027-01-27 21:30,9:30 PM,regular,MIN,DEN,Target Center,"Minneapolis, MN",ESPN,False
 401910436,2027-01-27,2027-01-27 22:00,10:00 PM,regular,POR,GSW,Moda Center,"Portland, OR",KUNP 16 / BlazerVision,False
-401910437,2027-01-28,2027-01-28 19:00,7:00 PM,regular,IND,LAL,Gainbridge Fieldhouse,"Indianapolis, IN",Spectrum Sports Net / Spectrum Sports Net + / DAZN IND,False
+401910437,2027-01-28,2027-01-28 19:00,7:00 PM,regular,IND,LAL,Gainbridge Fieldhouse,"Indianapolis, IN",Spectrum Sports Net / Spectrum Sports Net +,False
 401910438,2027-01-28,2027-01-28 19:00,7:00 PM,regular,NYK,ATL,Madison Square Garden,"New York, NY",Prime Video,False
 401910439,2027-01-28,2027-01-28 19:00,7:00 PM,regular,ORL,CHI,Kia Center,"Orlando, FL",,False
 401910440,2027-01-28,2027-01-28 19:00,7:00 PM,regular,WAS,SAC,Capital One Arena,"Washington, DC",MNMT,False
@@ -938,7 +942,7 @@ game_id,date,tip_et,time_et,season_type,home_team,away_team,venue,city,broadcast
 401910596,2027-02-18,2027-02-18 19:30,7:30 PM,regular,MIN,SAS,Target Center,"Minneapolis, MN",Prime Video,False
 401910597,2027-02-18,2027-02-18 20:00,8:00 PM,regular,MEM,BOS,FedExForum,"Memphis, TN",DAZN MEM,False
 401910598,2027-02-18,2027-02-18 22:00,10:00 PM,regular,LAL,HOU,crypto.com Arena,"Los Angeles, CA",Prime Video / Spectrum Sports Net / Spectrum Sports Net +,False
-401910599,2027-02-18,2027-02-18 22:00,10:00 PM,regular,POR,IND,Moda Center,"Portland, OR",KUNP 16 / BlazerVision / DAZN IND,False
+401910599,2027-02-18,2027-02-18 22:00,10:00 PM,regular,POR,IND,Moda Center,"Portland, OR",KUNP 16 / BlazerVision,False
 401910600,2027-02-25,2027-02-25 19:00,7:00 PM,regular,CLE,SAC,Rocket Arena,"Cleveland, OH",DAZN CLE,False
 401910601,2027-02-25,2027-02-25 19:00,7:00 PM,regular,DET,MIA,Little Caesars Arena,"Detroit, MI",,False
 401910602,2027-02-25,2027-02-25 19:00,7:00 PM,regular,ORL,CHA,Kia Center,"Orlando, FL",DAZN CHA,False
@@ -951,7 +955,7 @@ game_id,date,tip_et,time_et,season_type,home_team,away_team,venue,city,broadcast
 401910609,2027-02-25,2027-02-25 22:30,10:30 PM,regular,LAC,UTA,Intuit Dome,"Inglewood, CA",ClipperVision / KJZZ-TV / Jazz+,False
 401910610,2027-02-26,2027-02-26 19:30,7:30 PM,regular,BOS,CLE,TD Garden,"Boston, MA",ESPN / DAZN CLE,False
 401910611,2027-02-26,2027-02-26 19:30,7:30 PM,regular,TOR,ATL,Scotiabank Arena,"Toronto, ON",,False
-401910612,2027-02-26,2027-02-26 20:00,8:00 PM,regular,MIN,IND,Target Center,"Minneapolis, MN",DAZN MIN,False
+401910612,2027-02-26,2027-02-26 20:00,8:00 PM,regular,MIN,IND,Target Center,"Minneapolis, MN",DAZN MIN / DAZN IND,False
 401910613,2027-02-26,2027-02-26 20:00,8:00 PM,regular,SAS,MEM,Moody Center,"Austin, TX",DAZN SAS / DAZN MEM,False
 401910614,2027-02-26,2027-02-26 20:30,8:30 PM,regular,HOU,CHA,Toyota Center (Houston),"Houston, TX",DAZN CHA,False
 401910615,2027-02-26,2027-02-26 22:00,10:00 PM,regular,DEN,LAL,Ball Arena,"Denver, CO",ESPN / Spectrum Sports Net / Spectrum Sports Net +,False
@@ -994,7 +998,7 @@ game_id,date,tip_et,time_et,season_type,home_team,away_team,venue,city,broadcast
 401910652,2027-03-03,2027-03-03 21:00,9:00 PM,regular,PHX,BKN,Mortgage Matchup Center,"Phoenix, AZ",DAZN (YES) / Suns Live / Arizona's Family 3TV,False
 401910653,2027-03-03,2027-03-03 22:00,10:00 PM,regular,DEN,SAS,Ball Arena,"Denver, CO",ESPN,False
 401910654,2027-03-04,2027-03-04 19:00,7:00 PM,regular,CLE,POR,Rocket Arena,"Cleveland, OH",KUNP 16 / BlazerVision / DAZN CLE,False
-401910655,2027-03-04,2027-03-04 19:00,7:00 PM,regular,ORL,IND,Kia Center,"Orlando, FL",,False
+401910655,2027-03-04,2027-03-04 19:00,7:00 PM,regular,ORL,IND,Kia Center,"Orlando, FL",DAZN IND,False
 401910656,2027-03-04,2027-03-04 19:00,7:00 PM,regular,PHI,LAL,Xfinity Mobile Arena,"Philadelphia, PA",Prime Video / Spectrum Sports Net / Spectrum Sports Net +,False
 401910657,2027-03-04,2027-03-04 19:30,7:30 PM,regular,ATL,MEM,State Farm Arena,"Atlanta, GA",DAZN MEM,False
 401910658,2027-03-04,2027-03-04 21:30,9:30 PM,regular,DAL,NYK,American Airlines Center,"Dallas, TX",Prime Video,False
@@ -1043,7 +1047,7 @@ game_id,date,tip_et,time_et,season_type,home_team,away_team,venue,city,broadcast
 401910701,2027-03-10,2027-03-10 22:00,10:00 PM,regular,POR,DEN,Moda Center,"Portland, OR",KUNP 16 / BlazerVision,False
 401910702,2027-03-10,2027-03-10 22:00,10:00 PM,regular,SAC,GSW,Golden 1 Center,"Sacramento, CA",,False
 401910703,2027-03-10,2027-03-10 22:30,10:30 PM,regular,LAC,NYK,Intuit Dome,"Inglewood, CA",KTLA / ClipperVision,False
-401910704,2027-03-11,2027-03-11 19:00,7:00 PM,regular,CHA,IND,Spectrum Center,"Charlotte, NC",DAZN CHA,False
+401910704,2027-03-11,2027-03-11 19:00,7:00 PM,regular,CHA,IND,Spectrum Center,"Charlotte, NC",DAZN CHA / DAZN IND,False
 401910705,2027-03-11,2027-03-11 19:00,7:00 PM,regular,DET,MIL,Little Caesars Arena,"Detroit, MI",MyMi / Bucks App,False
 401910706,2027-03-11,2027-03-11 19:30,7:30 PM,regular,BOS,MEM,TD Garden,"Boston, MA",DAZN MEM,False
 401910707,2027-03-11,2027-03-11 19:30,7:30 PM,regular,SAS,PHI,Frost Bank Center,"San Antonio, TX",Prime Video,False
@@ -1096,7 +1100,7 @@ game_id,date,tip_et,time_et,season_type,home_team,away_team,venue,city,broadcast
 401910754,2027-03-17,2027-03-17 22:00,10:00 PM,regular,GSW,MEM,Chase Center,"San Francisco, CA",DAZN MEM,False
 401910755,2027-03-17,2027-03-17 22:00,10:00 PM,regular,LAL,PHX,crypto.com Arena,"Los Angeles, CA",ESPN / Spectrum Sports Net / Spectrum Sports Net + / Arizona's Family 3TV / Suns Live,False
 401910756,2027-03-17,2027-03-17 22:00,10:00 PM,regular,POR,MIA,Moda Center,"Portland, OR",KUNP 16 / BlazerVision,False
-401910757,2027-03-18,2027-03-18 19:00,7:00 PM,regular,IND,TOR,Gainbridge Fieldhouse,"Indianapolis, IN",,False
+401910757,2027-03-18,2027-03-18 19:00,7:00 PM,regular,IND,TOR,Gainbridge Fieldhouse,"Indianapolis, IN",DAZN IND,False
 401910758,2027-03-18,2027-03-18 19:00,7:00 PM,regular,WAS,PHI,Capital One Arena,"Washington, DC",NBA TV,False
 401910759,2027-03-18,2027-03-18 19:30,7:30 PM,regular,BOS,ORL,TD Garden,"Boston, MA",,False
 401910760,2027-03-18,2027-03-18 20:00,8:00 PM,regular,MIL,DET,Fiserv Forum,"Milwaukee, WI",MyMi / Bucks App,False
@@ -1126,7 +1130,7 @@ game_id,date,tip_et,time_et,season_type,home_team,away_team,venue,city,broadcast
 401910784,2027-03-21,2027-03-21 19:30,7:30 PM,regular,PHI,SAS,Xfinity Mobile Arena,"Philadelphia, PA",NBC,False
 401910785,2027-03-21,2027-03-21 22:00,10:00 PM,regular,LAL,DAL,crypto.com Arena,"Los Angeles, CA",NBC,False
 401910786,2027-03-22,2027-03-22 19:00,7:00 PM,regular,CLE,HOU,Rocket Arena,"Cleveland, OH",DAZN CLE,False
-401910787,2027-03-22,2027-03-22 19:00,7:00 PM,regular,ORL,IND,Kia Center,"Orlando, FL",NBCSN / DAZN IND,False
+401910787,2027-03-22,2027-03-22 19:00,7:00 PM,regular,ORL,IND,Kia Center,"Orlando, FL",NBCSN,False
 401910788,2027-03-22,2027-03-22 20:00,8:00 PM,regular,CHI,SAC,United Center,"Chicago, IL",,False
 401910789,2027-03-22,2027-03-22 20:00,8:00 PM,regular,MEM,CHA,FedExForum,"Memphis, TN",DAZN MEM / DAZN CHA,False
 401910790,2027-03-22,2027-03-22 20:00,8:00 PM,regular,MIL,WAS,Fiserv Forum,"Milwaukee, WI",MyMi / Bucks App,False
@@ -1152,7 +1156,7 @@ game_id,date,tip_et,time_et,season_type,home_team,away_team,venue,city,broadcast
 401910810,2027-03-24,2027-03-24 22:30,10:30 PM,regular,LAC,MIL,Intuit Dome,"Inglewood, CA",ClipperVision / MyMi / Bucks App,False
 401910811,2027-03-25,2027-03-25 19:00,7:00 PM,regular,CLE,LAL,Rocket Arena,"Cleveland, OH",Spectrum Sports Net / Spectrum Sports Net + / DAZN CLE,False
 401910812,2027-03-25,2027-03-25 19:00,7:00 PM,regular,DET,HOU,Little Caesars Arena,"Detroit, MI",,False
-401910813,2027-03-25,2027-03-25 19:00,7:00 PM,regular,IND,SAS,Gainbridge Fieldhouse,"Indianapolis, IN",DAZN SAS,False
+401910813,2027-03-25,2027-03-25 19:00,7:00 PM,regular,IND,SAS,Gainbridge Fieldhouse,"Indianapolis, IN",DAZN SAS / DAZN IND,False
 401910814,2027-03-25,2027-03-25 19:30,7:30 PM,regular,BKN,DEN,Barclays Center,"Brooklyn, NY",NBA TV / DAZN (YES),False
 401910815,2027-03-25,2027-03-25 19:30,7:30 PM,regular,MIA,UTA,Kaseya Center,"Miami, FL",KJZZ-TV / Jazz+,False
 401910816,2027-03-25,2027-03-25 20:00,8:00 PM,regular,MEM,CHI,FedExForum,"Memphis, TN",DAZN MEM,False
@@ -1204,7 +1208,7 @@ game_id,date,tip_et,time_et,season_type,home_team,away_team,venue,city,broadcast
 401910862,2027-03-31,2027-03-31 21:30,9:30 PM,regular,DAL,DEN,American Airlines Center,"Dallas, TX",ESPN / KFAA-TV / MavsTV,False
 401910863,2027-03-31,2027-03-31 22:00,10:00 PM,regular,POR,HOU,Moda Center,"Portland, OR",KUNP 16 / BlazerVision,False
 401910864,2027-04-01,2027-04-01 19:00,7:00 PM,regular,CLE,BOS,Rocket Arena,"Cleveland, OH",Prime Video,False
-401910865,2027-04-01,2027-04-01 19:00,7:00 PM,regular,IND,ORL,Gainbridge Fieldhouse,"Indianapolis, IN",DAZN IND,False
+401910865,2027-04-01,2027-04-01 19:00,7:00 PM,regular,IND,ORL,Gainbridge Fieldhouse,"Indianapolis, IN",,False
 401910866,2027-04-01,2027-04-01 19:30,7:30 PM,regular,NYK,CHA,Madison Square Garden,"New York, NY",DAZN CHA,False
 401910867,2027-04-01,2027-04-01 21:30,9:30 PM,regular,OKC,LAL,Paycom Center,"Oklahoma City, OK",Prime Video / Spectrum Sports Net / Spectrum Sports Net +,False
 401910868,2027-04-02,2027-04-02 19:00,7:00 PM,regular,WAS,PHI,Capital One Arena,"Washington, DC",,False
