@@ -1,6 +1,6 @@
 pandas
 numpy
-scikit-learn
+scikit-learn==1.10.0  # must match the version that saved models/nba_predictor.pkl
 nba_api
 matplotlib
 joblib

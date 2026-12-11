@@ -123,6 +123,8 @@ docker run --rm -p 8501:8501 nba-predictor streamlit run streamlit_app.py --serv
 
 ## Setup (without Docker)
 
+Needs Python 3.12 or newer.
+
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
