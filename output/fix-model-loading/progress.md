@@ -1,7 +1,7 @@
 # Progress: fix-model-loading
 
-**Current phase:** Phase 4: implementation (Milestone 3: ship)
-**Status:** Committed; waiting for user (push + PR approval)
+**Current phase:** Phase 5: summary
+**Status:** Complete
 **GitHub repository:** https://github.com/arinb44/MachineLearningNBA (confirmed 2026-12-11)
 
 ## Completed milestones
@@ -14,10 +14,16 @@
 
 - 2026-12-11: Committed "Retrain the model on scikit-learn 1.10.0 and pin it" on `fix/model-loading`.
 
+- 2026-12-11: Pushed `fix/model-loading` (de2f30a) and opened https://github.com/arinb44/MachineLearningNBA/pull/2 into `main`.
+
+- 2026-12-11: The user merged PR #2 (1cddcb6); PR CI `test` and `docker` passed.
+- 2026-12-11: Milestone 4: live app verified. The home and Predictions pages show predictions with no error.
+- 2026-12-11: Phase 5: `summary.md` written.
+
 ## Next step
-Ask to push (`git push -u origin fix/model-loading`) and to open a PR to `main`. To re-run tests, recreate the venv: `python3.12 -m venv <dir> && <dir>/bin/pip install -r requirements.txt pytest`.
+None. The project is complete, and the final docs are committed on `fix/model-loading`.
 
 ## Open questions
-- GitHub repository for commits (ask before the first commit).
+- None.
 
 **Last updated:** 2026-12-11
