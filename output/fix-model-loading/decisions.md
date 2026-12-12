@@ -13,3 +13,7 @@
 | 2026-12-11 | README Python note | 3.12+ (scikit-learn 1.10.0's minimum), correcting the plan's 3.10+ |
 | 2026-12-11 | GitHub repository | arinb44/MachineLearningNBA (origin) |
 | 2026-12-11 | Commit (code, model, README, docs) | Approved |
+| 2026-12-11 | Push to origin/fix/model-loading; open PR into main | Approved; PR #2 opened |
+| 2026-12-11 | Turn on Auto-fix for PR #2 | Requested; blocked by the app's auto-mode check, so it stayed off |
+| 2026-12-11 | Merge PR #2 | Merged by the user (1cddcb6) |
+| 2026-12-11 | Commit the final docs | Requested by the user; committed on `fix/model-loading` |
